@@ -1,0 +1,11 @@
+h1 {
+    margin: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
